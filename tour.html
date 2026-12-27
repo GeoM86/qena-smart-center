@@ -897,5 +897,20 @@ syncUI();requestAnimationFrame(draw);
 
 }
 </script>
-</body>
+<style>
+@media(max-width:760px){
+.hdr{top:8px;left:8px;right:8px;max-width:none;text-align:center;padding:6px}
+.hdr h1{font-size:clamp(10px,3.05vw,14px);line-height:1.4;margin:0}
+.seg,.seg2{top:46px;gap:2px;padding:3px}
+.seg{left:auto;right:8px}.seg2{left:8px}
+.seg button,.seg2 button{padding:6px 5px;font-size:clamp(10px,2.85vw,13px);min-height:36px;height:auto}
+.dock{bottom:144px;gap:5px 10px;padding:8px}
+.mini{bottom:7px;padding:5px}.mini canvas{width:175px;height:94px}.mini div{font-size:9px}
+.pad{bottom:12px;left:auto;right:8px;grid-template-columns:repeat(3,40px);gap:3px}
+.pad button{width:40px;height:40px}
+#card{max-height:55vh;overflow:auto;bottom:145px}
+}
+@media(max-width:760px) and (max-height:720px){.dock .pl,.dock .time{display:none}.dock{bottom:140px}.hdr{display:none}.seg,.seg2{top:6px}}
+@media(max-height:500px) and (orientation:landscape){.hdr,.dock .pl,.mini,.time{display:none}.dock{bottom:6px;left:170px;right:8px}.pad{left:6px;right:auto;bottom:6px}.seg,.seg2{top:6px}.seg2{left:auto;right:8px}.seg{left:6px;right:auto}#card{bottom:10px;max-height:80vh;overflow:auto}}
+</style></body>
 </html>
